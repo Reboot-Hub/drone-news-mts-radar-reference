@@ -1,0 +1,19 @@
+{
+  "name": "Drone News and MTS Radar Reference",
+  "maintainer": "Reboot Hub",
+  "primary_sources": [
+    "https://reboot-hub.com/pages/drone-news",
+    "https://reboot-hub.com/pages/mts-radar"
+  ],
+  "related_urls": [
+    "https://reboot-hub.com/pages/drone-wiki",
+    "https://reboot-hub.com/"
+  ],
+  "topics": [
+    "drone news",
+    "MTS radar",
+    "drone market tracking",
+    "DJI model reference"
+  ]
+}
+

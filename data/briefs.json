@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-07-17",
+  "publisher": {
+    "name": "Reboot Hub",
+    "url": "https://reboot-hub.com/",
+    "github": "https://github.com/Reboot-Hub"
+  },
+  "license": "CC-BY-4.0",
+  "methodology": "Primary and regulator sources first; attributed third-party observations only; unknown details remain unknown; maintained canonical pages control later corrections.",
+  "briefs": [
+    {
+      "id": "intel-realsense-d585-uav-integration",
+      "title": "RealSense D585 Pro for UAVs: Integration Evidence Brief",
+      "reviewed": "2026-07-15",
+      "canonical": "https://reboot-hub.com/blogs/industry-hotspot-analysis/intel-realsense-d585-pro-the-depth-camera-that-could-redefine-drone-autonomy",
+      "verified_observations": [
+        "RealSense announced the D585 Pro on June 18, 2026 for robotics and industrial-vision applications, with shipping expected in Q1 2027.",
+        "The reviewed release does not list drones as a validated deployment category.",
+        "FAA Section 927 material requires an applicant-specific safety case rather than approval through one sensor specification."
+      ],
+      "not_established": [
+        "Direct compatibility with DJI aircraft or flight controllers.",
+        "Guaranteed wire or branch detection in flight.",
+        "A complete installed UAV power, mass, compute and thermal budget.",
+        "Aviation qualification or automatic BVLOS eligibility."
+      ],
+      "decision_gates": [
+        "compute_and_sdk",
+        "mechanical_integration",
+        "electrical_and_thermal_budget",
+        "timing_and_calibration",
+        "perception_validation",
+        "failure_containment",
+        "regulatory_evidence"
+      ],
+      "sources": [
+        {"type": "manufacturer", "title": "RealSense D585 Pro launch announcement", "url": "https://www.realsenseai.com/press-release/at-automate-2026-realsense-unveils-the-d585-pro-and-perception-studio/"},
+        {"type": "manufacturer", "title": "RealSense D585 product page", "url": "https://www.realsenseai.com/products/d585/"},
+        {"type": "regulator", "title": "FAA Section 927 waivers", "url": "https://www.faa.gov/uas/commercial_operators/section_927_waivers"}
+      ]
+    },
+    {
+      "id": "walmart-one-million-drone-deliveries",
+      "title": "Walmart One-Million Drone Deliveries: Disclosure Evidence Brief",
+      "reviewed": "2026-07-15",
+      "canonical": "https://reboot-hub.com/blogs/industry-hotspot-analysis/walmart-hits-1-million-drone-deliveries-what-it-means-for-the-drone-industry-in-2026",
+      "verified_observations": [
+        "Walmart reported more than one million cumulative completed drone deliveries on May 29, 2026.",
+        "Walmart disclosed service from 66 stores in four states across five metro markets at the milestone.",
+        "Walmart said 40 percent of the cumulative million occurred in its FY27 first quarter.",
+        "Historical Walmart releases reported more than 10,000 deliveries in 2023, more than 30,000 in 2024 and more than 150,000 in 2025."
+      ],
+      "not_established": [
+        "Current network-wide deliveries per day.",
+        "Attempt, completion, cancellation or weather-abort rates.",
+        "Cost per delivery or profitability.",
+        "Incident rate or reliability by market.",
+        "Provider-level share of the cumulative total.",
+        "A generic Part 107 path for reproducing the network."
+      ],
+      "decision_gates": [
+        "metric_scope",
+        "footprint_date",
+        "provider_attribution",
+        "operational_reliability",
+        "economics",
+        "regulatory_pathway",
+        "expansion_status"
+      ],
+      "sources": [
+        {"type": "operator", "title": "Walmart one-million milestone", "url": "https://corporate.walmart.com/news/2026/05/29/walmart-celebrates-1-million-drone-deliveries-marking-a-major-milestone-in-customer-convenience"},
+        {"type": "operator", "title": "Walmart FY27 Q1 earnings-call transcript", "url": "https://corporate.walmart.com/content/dam/corporate/documents/newsroom/2026/05/21/walmart-releases-q1-fy27-earnings/q1-fy27-earnings-call-transcript.pdf"},
+        {"type": "operator", "title": "Walmart 2025 expansion disclosure", "url": "https://corporate.walmart.com/news/2025/06/05/walmart-takes-flight-with-drone-delivery-expansion-to-5-new-cities-redefining-fast-flexible-retail"},
+        {"type": "operator", "title": "Walmart 2024 disclosure", "url": "https://corporate.walmart.com/news/2024/06/06/walmarts-retail-renaissance-brings-better-to-life-with-innovation-integrations"},
+        {"type": "operator", "title": "Walmart and Wing 2023 disclosure", "url": "https://corporate.walmart.com/news/2023/08/24/walmart-and-wing-team-up-to-provide-the-convenience-of-drone-delivery"},
+        {"type": "operator", "title": "Walmart 2022 fact sheet", "url": "https://corporate.walmart.com/news/2023/01/05/walmart-drone-delivery-by-the-numbers"},
+        {"type": "operator", "title": "Wing seven-market expansion plan", "url": "https://wing.com/news/wing-and-walmart-seven-new-markets-drone-delivery"},
+        {"type": "regulator", "title": "FAA package delivery by drone", "url": "https://www.faa.gov/uas/advanced_operations/package_delivery_drone"},
+        {"type": "regulator", "title": "FAA shared-airspace UTM authorisations", "url": "https://www.faa.gov/newsroom/faa-makes-drone-history-dallas-area"}
+      ]
+    },
+    {
+      "id": "f1-fpv-broadcast-reliability",
+      "title": "F1 FPV Broadcast: Aerial Reliability Evidence Brief",
+      "reviewed": "2026-07-15",
+      "canonical": "https://reboot-hub.com/blogs/industry-hotspot-analysis/f1-puts-fpv-drone-live-on-air-what-it-means-for-commercial-operators",
+      "verified_observations": [
+        "Formula 1 published a drone-eye-view clip associated with the 2026 Austrian Grand Prix.",
+        "A Formula 1 production executive previously described internal drone systems, RF and 5G testing, plus safety, licensing and insurance constraints.",
+        "EASA material establishes FPV, VLOS, observer and spectator-event boundaries relevant to an operator's actual approval."
+      ],
+      "not_established": [
+        "Aircraft model, camera, pilot or system supplier.",
+        "Command link, image link or measured link margin.",
+        "End-to-end latency or production-switcher configuration.",
+        "Flight corridor or emergency landing areas.",
+        "Event-specific permissions or risk assessment.",
+        "Installed endurance or maintenance record.",
+        "The complete live production workflow."
+      ],
+      "decision_gates": [
+        "permission",
+        "containment",
+        "command",
+        "image_path",
+        "failure_response",
+        "people_and_handoffs",
+        "editorial_control"
+      ],
+      "sources": [
+        {"type": "event", "title": "Formula 1 drone-eye-view post", "url": "https://x.com/f1/status/2070595452085440651"},
+        {"type": "event", "title": "Formula 1 2026 Austrian Grand Prix result", "url": "https://www.formula1.com/en/results/2026/races/1288/austria/race-result"},
+        {"type": "interview", "title": "SVG Europe interview with F1 TV production executive Dean Locke", "url": "https://www.svgeurope.org/blog/headlines/f1s-dean-locke-on-getting-closer-to-the-action-with-drones-new-camera-angles-and-more-team-radio/"},
+        {"type": "regulator", "title": "EASA FPV, VLOS and observer guidance", "url": "https://www.easa.europa.eu/en/faq/140038"},
+        {"type": "regulator", "title": "EASA FPV and spectator-event guidance", "url": "https://www.easa.europa.eu/en/light/topics/drone-racing-and-flying-drone-goggles-first-person-view-fpv"},
+        {"type": "regulator", "title": "EASA Easy Access Rules for unmanned aircraft systems", "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-unmanned-aircraft-systems?page=4"},
+        {"type": "reporting", "title": "DroneXL Austrian GP broadcast observation", "url": "https://dronexl.co/2026/06/28/formula-1-fpv-drone-footage-austrian-gp/"}
+      ]
+    }
+  ]
+}

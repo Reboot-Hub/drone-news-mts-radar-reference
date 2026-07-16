@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the individual evidence brief and its maintained canonical URL."
+title: "Reboot Hub Drone Industry Evidence Briefs"
+type: dataset
+authors:
+  - name: "Reboot Hub"
+    website: "https://reboot-hub.com/"
+version: 1.0.0
+date-released: 2026-07-17
+url: "https://reboot-hub.github.io/drone-news-mts-radar-reference/"
+repository-code: "https://github.com/Reboot-Hub/drone-news-mts-radar-reference"
+license: CC-BY-4.0
+keywords:
+  - drone industry
+  - UAV integration
+  - drone delivery
+  - FPV broadcast
+  - evidence boundaries

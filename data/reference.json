@@ -1,19 +1,17 @@
 {
-  "name": "Drone News and MTS Radar Reference",
-  "maintainer": "Reboot Hub",
-  "primary_sources": [
+  "name": "Reboot Hub Drone Industry Evidence Briefs",
+  "collection_url": "https://reboot-hub.github.io/drone-news-mts-radar-reference/",
+  "machine_readable_record": "https://reboot-hub.github.io/drone-news-mts-radar-reference/data/briefs.json",
+  "maintainer": {
+    "name": "Reboot Hub",
+    "url": "https://reboot-hub.com/"
+  },
+  "primary_references": [
     "https://reboot-hub.com/pages/drone-news",
-    "https://reboot-hub.com/pages/mts-radar"
-  ],
-  "related_urls": [
+    "https://reboot-hub.com/pages/mts-radar",
     "https://reboot-hub.com/pages/drone-wiki",
-    "https://reboot-hub.com/"
+    "https://reboot-hub.com/pages/reboot-hub-data"
   ],
-  "topics": [
-    "drone news",
-    "MTS radar",
-    "drone market tracking",
-    "DJI model reference"
-  ]
+  "license": "CC-BY-4.0",
+  "updated": "2026-07-17"
 }
-

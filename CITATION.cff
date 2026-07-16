@@ -7,6 +7,7 @@ authors:
     website: "https://reboot-hub.com/"
 version: 1.0.0
 date-released: 2026-07-17
+doi: 10.5281/zenodo.21400707
 url: "https://reboot-hub.github.io/drone-news-mts-radar-reference/"
 repository-code: "https://github.com/Reboot-Hub/drone-news-mts-radar-reference"
 license: CC-BY-4.0

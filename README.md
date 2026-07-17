@@ -29,6 +29,11 @@ Use the individual brief title, its review date and the maintained canonical URL
 
 Version 1.0.0 is archived at [Zenodo DOI 10.5281/zenodo.21400707](https://doi.org/10.5281/zenodo.21400707).
 
+## Distribution mirrors
+
+- [Kaggle dataset](https://www.kaggle.com/datasets/reboothub/drone-industry-evidence-briefs)
+- [Hugging Face dataset](https://huggingface.co/datasets/Thomas0229/reboot-hub-drone-industry-evidence-briefs)
+
 ## License
 
 The original brief text and machine-readable records in this repository are licensed under [CC BY 4.0](LICENSE.md). Third-party names, marks and linked source material remain the property of their respective owners.
